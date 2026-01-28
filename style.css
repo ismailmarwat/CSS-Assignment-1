@@ -1,0 +1,92 @@
+/* style.css */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Georgia', serif;
+    background-color: #ffffff;
+    color: #333333;
+    line-height: 1.6;
+}
+
+.container {
+    max-width: 800px;
+    margin: 0 auto;
+    padding: 80px 20px 40px; /* top padding zyada kiya taake content upar se door na lage */
+}
+
+/* Article Header */
+.article-header {
+    text-align: center;
+    margin-bottom: 60px;
+}
+
+.category {
+    font-size: 14px;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    color: #999999;
+    margin-bottom: 20px;
+}
+
+.title {
+    font-size: 40px;
+    font-weight: bold;
+    color: #000000;
+    margin-bottom: 20px;
+    line-height: 1.2;
+}
+
+.meta {
+    font-size: 14px;
+    color: #999999;
+}
+
+/* Article Content */
+.article-content {
+    font-size: 18px;
+    margin-bottom: 60px;
+}
+
+.article-content p {
+    margin-bottom: 24px;
+    text-align: justify;
+}
+
+/* Continue Reading Link */
+.article-footer {
+    text-align: left;
+    padding-top: 20px;
+    border-top: 1px solid #eeeeee;
+}
+
+.continue-reading {
+    font-size: 16px;
+    color: #666666;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.continue-reading:hover {
+    color: #000000;
+    text-decoration: underline;
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+    .title {
+        font-size: 32px;
+    }
+    
+    .article-content {
+        font-size: 17px;
+    }
+    
+    .container {
+        padding: 60px 15px 30px;
+    }
+}
